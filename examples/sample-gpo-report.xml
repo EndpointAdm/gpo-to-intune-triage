@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Synthetic sample in GPMC report shape. Not from a real tenant/domain. -->
+<GPO>
+  <Name>EXAMPLE-Workstation-Baseline</Name>
+  <Computer>
+    <ExtensionData>
+      <Extension>
+        <Policy><Name>Minimum password length</Name><Category>Account Policies/Password Policy</Category><State>14</State></Policy>
+        <Policy><Name>Windows Firewall: Protect all network connections</Name><Category>Windows Firewall</Category><State>Enabled</State></Policy>
+        <Policy><Name>Logon script</Name><Category>Scripts</Category><State>map-drives.bat</State></Policy>
+        <Policy><Name>Drive Maps</Name><Category>Preferences</Category><State>H: to \\files\home</State></Policy>
+        <Policy><Name>Turn off Autoplay</Name><Category>AutoPlay Policies</Category><State>Enabled</State></Policy>
+      </Extension>
+    </ExtensionData>
+  </Computer>
+</GPO>
